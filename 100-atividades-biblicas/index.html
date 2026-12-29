@@ -60,4 +60,5 @@ $('tr').onkeydown=e=>{if(e.key==='ArrowRight')an(1);if(e.key==='ArrowLeft')an(-1
 const pt=()=>$('cmp').style.setProperty('--x',$('rg').value+'%');$('rg').oninput=pt;pt();
 const hr=document.querySelector('.hero'),of=$('comprar'),ro=()=>{const o=of.getBoundingClientRect();$('fx').classList.toggle('on',hr.getBoundingClientRect().bottom<0&&!(o.top<innerHeight&&o.bottom>0))};addEventListener('scroll',ro,{passive:true});ro();
 document.querySelectorAll('a[data-checkout]').forEach(a=>{const u=new URL(a.href);new URLSearchParams(location.search).forEach((v,k)=>u.searchParams.set(k,v));a.href=u})}
+document.querySelectorAll('a[data-checkout]').forEach(a=>a.addEventListener('click',()=>{if(window.fbq)fbq('track','AddToCart',{content_name:'100 Atividades - pagina 1',value:27,currency:'BRL'})}));
 </script></body></html>
